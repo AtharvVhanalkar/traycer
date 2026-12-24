@@ -975,7 +975,7 @@ function TakeUpdateButton(props: {
 function SkillPullRequestLine(props: {
   readonly pullRequest: SkillPullRequest;
 }): ReactNode {
-  const { by, number, url } = props.pullRequest;
+  const { number, url } = props.pullRequest;
   const openLink = useOpenLink();
   return (
     <SkillDialogStrip
@@ -994,7 +994,7 @@ function SkillPullRequestLine(props: {
         </Button>
       }
     >
-      {pullRequestLine(authorName(by), number)}
+      {pullRequestLine(props.pullRequest)}
     </SkillDialogStrip>
   );
 }
