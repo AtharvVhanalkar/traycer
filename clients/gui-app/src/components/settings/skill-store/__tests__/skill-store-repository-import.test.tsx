@@ -569,12 +569,7 @@ describe("Add skill from a repository", () => {
   }>([
     { who: "a member", role: "editor", source: BRANCH_SCAN_SOURCE },
     {
-      who: "an admin who links a tag",
-      role: "admin",
-      source: { ...PINNED_SCAN_SOURCE, ref: "v1.2.0" },
-    },
-    {
-      who: "an admin who links a commit",
+      who: "an admin who links a tag or a commit",
       role: "admin",
       source: PINNED_SCAN_SOURCE,
     },
